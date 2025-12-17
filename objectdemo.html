@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        let employee={
+            id:100,
+            name:"louie",
+            address:{
+                city:"cebu",
+                postal:"6014"
+            },
+            f1:function()
+            {
+                console.log(this.address)
+            }
+        }
+
+        // console.log(employee.name)
+        // console.log(employee.address.city)
+        // console.log(employee.f1())
+
+        //Destructuring object
+        let emp={
+            id:100,
+            name:'louie',
+            salary: 2666
+        }
+
+        // let {id,name}=emp
+        let {id:empID,name:empName}=emp
+
+        // console.log(empID);
+
+        // spread oprator ES6
+        let emp1= {...emp}
+        // console.log(emp1);
+
+
+        //rest operator
+        let user={
+            id:100,
+            name:'Louie',
+            age:24
+        }
+
+        let {id,...dt}=user
+        console.log(id)
+        console.log(dt)
+        
+
+        //ES6
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

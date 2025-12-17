@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function f1() {
+            const x= document.getElementById("b1")
+            x.addEventListener("click",function(){
+                alert("button clicked")
+            });
+        }
+    </script>
+</head>
+<body>
+    <button id="b1" onclick="f1()">Click me</button>
+</body>
+</html>
