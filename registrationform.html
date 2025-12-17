@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        const emailPattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+        function validate(){
+            
+            let n = document.getElementById("name").value
+
+            if(n === "") {
+                alert("Name is empty")
+            }
+
+            let e = document.getElementById("email").value
+
+            if(e === "") {
+                alert("Email is empty")
+            }
+
+            if(!emailPattern.test(e)){
+                 alert("Email is invalid")
+            }
+
+            let c = document.getElementById("contact").value
+
+            if(c === "")
+            {
+                alert("Contact is empty")
+            }
+
+        }
+        
+
+    </script>
+</head>
+<body>
+    <p>Registration Form</p>
+    <p>
+    
+        Name:<input type="text" id="name">
+        <br><br>
+        Email:<input type="text" id="email">
+        <br><br>
+        Male<input type="radio" id="male" name="gender" value="male" > 
+        Female<input type="radio" id="female" name="gender" value="female">
+        <br><br>
+        Contact:<input type="text" id="contact">
+        <br><br>
+        <input type="submit" value="Submit" onclick="validate()">
+    </p>  
+</body>
+</html>
